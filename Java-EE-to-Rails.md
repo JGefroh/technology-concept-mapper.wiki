@@ -3,8 +3,8 @@ Rails and Java web applications pretty much do the same exact thing, just differ
 ### Core Concepts
 Java | Rails | Description  
 :-------- | :----- | :--------
-JPA | ActiveRecord | `ActiveRecord` has all of the persistence methods inside of it.
-Entity | ActiveRecord | an `ActiveRecord` model is the equivalent of your entity, just with persistence methods and behavior.
+JPA | ActiveRecord | `ActiveRecord` is Rails' ORM.
+Entity | ActiveRecord Model | an `ActiveRecord` model is like your entity, except instead of using EntityManager for persistence, it has the persistence methods in it.
 @ManyToMany / @ManyToOne / etc. | ActiveRecord | You can define relationships with methods such as `belongs_to(:user)` or `has_many(:events)` inside the ActiveRecord object.
 @id, @timestamp, fields | None | Rails does not require fields to be defined in the object. Fields are defined in the database migrations.
 JPA Schema Auto-Update | Migration | You can create a migration using `rails g migration name_of_migration`. A migration is basically a database change - adding fields, creating a table, etc. that changes schema. You create the migration, then run `rake db:migrate` to run it against the database. There is no auto-updating schema.
